@@ -34,7 +34,7 @@ jobs:
         RENOVATE_REQUIRE_CONFIG: required
         RENOVATE_SECRETS: '{"GITHUB_TOKEN":"${{ secrets.GITHUB_TOKEN }}"}'
       name: Self-hosted Renovate
-      uses: renovatebot/github-action@ebcbb513d07ead4d9c0c2139064301db05e84a3e
+      uses: renovatebot/github-action@1376d90bcd3a4d4e7393ae762eea56ac684aee38
       with:
         docker-cmd-file: modules/repository/ci/lib/renovate-docker-cmd.sh
         docker-user: root
