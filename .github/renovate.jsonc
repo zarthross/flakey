@@ -58,8 +58,7 @@
       "matchFileNames": [
         "modules/repository/ci/pinned-actions.json",
         "modules/repository/ci/ci.nix",
-        "flake.nix",
-        "flake.lock"
+        "flake.nix"
       ],
       "postUpgradeTasks": {
         "commands": ["bash modules/repository/ci/lib/renovate-generate.sh"],
@@ -68,6 +67,18 @@
           "flake.nix",
           ".github/workflows/*.yaml"
         ]
+      }
+    },
+    {
+      "description": "Regenerate, then format (nix fmt), after any nix-manager (flake.lock) update, including lock file maintenance. Matched by manager, not matchFileNames: for these updates the packageFile is flake.nix and flake.lock is only a lock file, so matchFileNames [\"flake.lock\"] never matched. Kept as its own non-overlapping rule because Renovate replaces (not concatenates) postUpgradeTasks.commands when rules overlap.",
+      "matchManagers": ["nix"],
+      "postUpgradeTasks": {
+        "commands": [
+          "bash modules/repository/ci/lib/renovate-generate.sh",
+          "bash modules/repository/ci/lib/renovate-fmt.sh"
+        ],
+        "executionMode": "branch",
+        "fileFilters": ["**/*"]
       }
     },
     {

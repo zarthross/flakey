@@ -52,6 +52,7 @@ let
       RENOVATE_ALLOWED_COMMANDS = ''
         [
           "^bash modules/repository/ci/lib/renovate-generate\\.sh$",
+          "^bash modules/repository/ci/lib/renovate-fmt\\.sh$",
           "^nix develop \\.\\./\\.\\. -c \\./update-hash\\.sh$"
         ]
       '';
