@@ -8,6 +8,6 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/../../../.."
 
 nix \
-  --accept-flake-config \
-  --quiet --quiet \
-  fmt
+	--accept-flake-config \
+	--quiet --quiet \
+	fmt
