@@ -12,6 +12,6 @@
 set -euo pipefail
 
 nix \
-  --accept-flake-config \
-  --quiet --quiet \
-  develop -c generate
+	--accept-flake-config \
+	--quiet --quiet \
+	develop -c generate
