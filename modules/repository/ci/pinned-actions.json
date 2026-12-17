@@ -12,7 +12,7 @@
     "sha": "cc9c08ba6c8df3b93a8f2db63e89b98368ae2ae8"
   },
   "renovatebot/github-action": {
-    "version": "v48.0.2",
-    "sha": "0f8f1d776438c9c3eac685549bef128e74fc332d"
+    "version": "v48.0.3",
+    "sha": "cd01a7e29b5091242878d716318b19d554f7ee30"
   }
 }
