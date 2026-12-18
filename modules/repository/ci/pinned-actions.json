@@ -4,8 +4,8 @@
     "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1"
   },
   "cachix/install-nix-action": {
-    "version": "v32.1.0",
-    "sha": "382a9ed9481c7c1f94f68b72ef105b3417c73877"
+    "version": "v32.1.1",
+    "sha": "f0447bf06aa65bf41cbcb8dc59be1676534b620c"
   },
   "EndBug/add-and-commit": {
     "version": "v11.1.1",
