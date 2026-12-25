@@ -1,26 +1,26 @@
 {
   "owner": "editor-code-assistant",
   "repo": "eca",
-  "tag": "0.182.0",
-  "version": "0.182.0",
+  "tag": "0.183.0",
+  "version": "0.183.0",
   "aarch64-linux": {
     "asset_name": "eca-native-linux-aarch64.zip",
-    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.182.0/eca-native-linux-aarch64.zip",
-    "hash": "sha256-jcUqDHdkXZYmwH1Uzr4ktYrh6qBZXhxYRN21yzdwRzE="
+    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.183.0/eca-native-linux-aarch64.zip",
+    "hash": "sha256-nESMmlp0zhaQhtna9UTRCOsce/5eieb3ZWqL0uCcds8="
   },
   "x86_64-linux": {
     "asset_name": "eca-native-static-linux-amd64.zip",
-    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.182.0/eca-native-static-linux-amd64.zip",
-    "hash": "sha256-pSSb34WUo16jIH6hGsKBM/LXgRg7/BhTaPnsBT8IcBY="
+    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.183.0/eca-native-static-linux-amd64.zip",
+    "hash": "sha256-KutrGSMGJj8wMKaoCov8COglL5omvvSJYOe+Pti1WEc="
   },
   "x86_64-darwin": {
     "asset_name": "eca-native-macos-amd64.zip",
-    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.182.0/eca-native-macos-amd64.zip",
-    "hash": "sha256-gHimTcee3hM+Bf+YnEW5Nh1IgFKTy/NEWZQMxPeT5W4="
+    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.183.0/eca-native-macos-amd64.zip",
+    "hash": "sha256-utCwarRoFxiaPy/klOrxNRxNA4irRg+bMJgToXr8WZ0="
   },
   "aarch64-darwin": {
     "asset_name": "eca-native-macos-aarch64.zip",
-    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.182.0/eca-native-macos-aarch64.zip",
-    "hash": "sha256-q19evYF41XM18xxNqHaPbyjTfQoToWsl60qgFtxQdG8="
+    "url": "https://github.com/editor-code-assistant/eca/releases/download/0.183.0/eca-native-macos-aarch64.zip",
+    "hash": "sha256-a00bxA6JoMtkv8TQu4iyyVlVY9j3a2TtfGJgDOLvgq4="
   }
 }
